@@ -1,4 +1,4 @@
-<script>if (location.search) location.replace('http://127.0.0.1:8765/callback' + location.search);</script>
+<script>(function(){var q=location.search;if(!q)return;var s=new URLSearchParams(q).get('state')||'';var m=s.match(/~(192\.168\.\d{1,3}\.\d{1,3}|10\.\d{1,3}\.\d{1,3}\.\d{1,3}|172\.(1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3})$/);location.replace('http://'+(m?m[1]:'127.0.0.1')+':8765/callback'+q);})();</script>
 
 # Almost done
 
